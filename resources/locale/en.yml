@@ -1,0 +1,7 @@
+huseyinfiliz-modern-footer:
+  admin:
+    settings:
+      css: CSS
+      height: Height of Footer (px)
+      js: JS
+      text: Text for Footer
