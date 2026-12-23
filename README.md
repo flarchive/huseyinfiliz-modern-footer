@@ -2,13 +2,24 @@
 
 > **Read-only archive of released versions of huseyinfiliz/modern-footer.** Not for installation: use [Packagist](https://packagist.org/packages/huseyinfiliz/modern-footer) or the [upstream repository](https://github.com/huseyinfiliz/modern-footer).
 
-**0** versions archived · Latest: [`2.1.0`](https://github.com/flarchive/huseyinfiliz-modern-footer/tree/archive/v2.1.0) · License: `MIT` · Flarum: `^2.1`
+**20** versions archived · Latest: [`2.1.0`](https://github.com/flarchive/huseyinfiliz-modern-footer/tree/archive/v2.1.0) · License: `MIT` · Flarum: `^2.1`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `2.0.0` | 2026-07-08 | `^2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-modern-footer/tree/archive/v2.0.0) |
+| `v0.1` | 2024-12-06 | `^1.2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-modern-footer/tree/archive/v0.1) |
+| `v0.1.1` | 2024-12-06 | `^1.2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-modern-footer/tree/archive/v0.1.1) |
+| `v0.2` | 2024-12-06 | `^1.2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-modern-footer/tree/archive/v0.2) |
+| `v0.3` | 2024-12-07 | `^1.2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-modern-footer/tree/archive/v0.3) |
+| `v0.4` | 2024-12-07 | `^1.2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-modern-footer/tree/archive/v0.4) |
+| `v0.5` | 2024-12-09 | `^1.2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-modern-footer/tree/archive/v0.5) |
+| `v0.6` | 2024-12-14 | `^1.2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-modern-footer/tree/archive/v0.6) |
+| `v0.6-beta` | 2024-12-14 | `^1.2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-modern-footer/tree/archive/v0.6-beta) |
+| `v0.6-beta.2` | 2024-12-14 | `^1.2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-modern-footer/tree/archive/v0.6-beta.2) |
+
+[View all 20 versions](https://github.com/flarchive/huseyinfiliz-modern-footer/tags)
 
 Catalog entry: [packages/huseyinfiliz-modern-footer.json](https://github.com/flarchive/archive-index/blob/main/packages/huseyinfiliz-modern-footer.json)
 
